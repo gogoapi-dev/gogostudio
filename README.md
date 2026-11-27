@@ -4,8 +4,8 @@
 
 # GogoStudio
 
-**Free native desktop AI Agent workbench & 1-click config manager for 15 AI coding tools.**  
-*Guest Mode & BYOK (OpenAI / Anthropic) supported out of the box — zero forced sign-in.*
+**Free native desktop AI Agent workbench (MCP · Skills · `@file`) & 1-click config manager for 15 AI coding tools.**  
+*Guest Mode & BYOK (OpenAI / Anthropic / Ollama) supported out of the box — zero forced sign-in.*
 
 <p>
   <strong>English</strong> ·
@@ -15,9 +15,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/version-v0.6.3-BE3B28?style=flat-square" alt="Version v0.6.3" /></a>
+  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/version-v0.7.0%20GA-BE3B28?style=flat-square" alt="Version v0.7.0 GA" /></a>
   <img src="https://img.shields.io/badge/platform-macOS%20(arm64%20%7C%20x64)%20%7C%20Windows%20(x64)-18181B?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/BYOK-OpenAI%20%7C%20Anthropic%20%7C%20Ollama-10B981?style=flat-square" alt="BYOK" />
+  <img src="https://img.shields.io/badge/MCP%20%2B%20Skills-1--Click%20Import-7C3AED?style=flat-square" alt="MCP + Skills" />
   <img src="https://img.shields.io/badge/1--Click%20Tools-15%20Clients-2563EB?style=flat-square" alt="15 Tools" />
 </p>
 
@@ -25,39 +26,47 @@
 
 ---
 
-<p align="center">
-  <img src="./assets/gogostudio-demo.gif" alt="GogoStudio v0.6.3 Product Demo" width="100%" />
-</p>
+https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 
 ## Why GogoStudio?
 
 If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Qwen Code, Kimi Code, Qoder, Goose, Cherry Studio** — you already know the pain:
 
-- Hunting down 15 different hidden config paths (`.json`, `.toml`, `.yaml`, `JSONC` with comments, `600`-mode credentials files)
+- Hunting down 15 different hidden config paths (`.json`, `.toml`, `.yaml`, `JSONC` with comments, `0600` credentials files)
 - Breaking existing MCP servers, plugins, or keybindings when hand-editing dotfiles
-- Forgetting what your original config looked like when you want to roll back
-- Switching between OpenAI-compatible (`/v1`) and Anthropic (`/v1/messages`, no trailing `/v1`) endpoints across tools
+- Re-configuring the same MCP servers over and over in every desktop AI client
+- Worrying about untrusted repos hiding malicious `.mcp.json` commands or leaking local secrets
 
-**GogoStudio solves this in one lightweight native desktop app (macOS & Windows):**
+**GogoStudio v0.7.0 GA solves all of this in one lightweight, security-hardened native desktop app (macOS & Windows):**
 
-1. **Guest Mode & Full BYOK (Free Forever)** — Launch without an account, plug in your own **OpenAI / Anthropic / DeepSeek / OpenRouter / SiliconFlow / Ollama** endpoints (1-click presets + auto `/models` fetch), and manage all 15 tools + run the local Agent workbench completely free.
-2. **Surgical Config Merging + Lossless Rollback** — Only touches provider/model fields, preserves your MCP servers, shortcuts, and JSONC comments, snapshots the true pre-GogoStudio original file (`.bak.orig`) once before writing, and supports **1-click per-tool or full rollback**.
-3. **Protocol Compatibility Guard** — Automatically checks whether your active BYOK provider matches each tool's required protocol (`anthropic`, `openai`, `openai-responses`, or `both`) before writing, so you never silently corrupt a config.
-4. **Built-in Local AI Agent Workbench** — Mount any local folder for file reading/editing with line-level red/green Diff & persistent revert, controlled shell execution with dangerous-command approval, **native PDF / Word / Excel / PPT parsing**, built-in webpage reader, and an embedded split-pane managed browser.
-5. **Local Token Analytics & 26-Week Heatmap** — Even in Guest/BYOK mode, get full local token breakdown (`input / cache read / output`), 3-color per-model stacked charts, turn logs, and a GitHub-style 26-week activity grid.
-6. **OS-Level Secret Encryption** — Third-party BYOK API keys are encrypted locally via **macOS Keychain / Windows DPAPI** (`Electron safeStorage`) with `0600` file permissions and never leave your machine.
+1. **Guest Mode & Full BYOK (Free Forever)** — Launch without an account, plug in your own **OpenAI / Anthropic / DeepSeek / OpenRouter / SiliconFlow / Ollama** endpoints (6 one-click presets + auto `/models` fetch), and use every local feature free.
+2. **15-Tool 1-Click Sync + Lossless Rollback** — Surgical field-level merging preserves your MCP servers, shortcuts, and JSONC comments; snapshots the true original file (`.bak.orig`) once before writing; enforces per-tool protocol guards (`anthropic`, `openai`, `openai-responses`, `both`); and supports **1-click per-tool or full rollback**.
+3. **Full MCP Ecosystem + 1-Click Local MCP Import** — Supports both **Stdio** and **Streamable HTTP** MCP servers (`Mcp-Session-Id` aware, macOS login-shell `PATH` hydrated, Windows `.cmd` safe). Click **Import from Local Tools** to auto-discover & deduplicate existing MCP servers from **Claude Code, Cursor, Codex, and Windsurf** in 3 seconds.
+4. **Native Local AI Agent Workbench (`@file` · Skills · Web Search · BG Tasks)** — Mount any folder for line-level red/green Diff editing with persistent revert, type `@` to fuzzy-insert workspace files, load **3-tier isolated Skills** (built-in / global / workspace), run **Research Subagents**, manage **background dev servers** with live logs & process-group cleanup, parse **PDF / Word / Excel / PPT** natively, search the web, and inspect live pages in a split-pane sandboxed browser.
+5. **GA-Grade Security Architecture** — **Workspace Trust Guard** blocks untrusted `.mcp.json` / project rules until you review full commands & red-flagged injection env vars (`NODE_OPTIONS`, `DYLD_*`, `LD_PRELOAD`, etc.); **3-tier approval modes**; **Ed25519 cryptographically signed** hot updates; **OS Keychain / DPAPI** encrypted secrets (`0600`); and DNS-resolved **SSRF** protection.
+6. **Local 26-Week Heatmap & Analytics** — Even in Guest/BYOK mode, get full local token breakdown (`input / cache read / output`), 3-color per-model stacked charts, turn logs, and a GitHub-style 26-week activity grid.
 
 ---
 
 ## Screenshots
 
 <details open>
-<summary><strong>Local Agent Workbench (Diff Revert, Native PDF/Office Parsing, Managed Browser & WorkPacks)</strong></summary>
+<summary><strong>Local Agent Workbench (Diff Revert, @file, Native PDF/Office Parsing, Managed Browser & WorkPacks)</strong></summary>
 <br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-light.png" />
   <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" alt="GogoStudio Local Agent Workbench" width="100%" />
+</picture>
+</details>
+
+<details>
+<summary><strong>15-Tool 1-Click Integrations & Lossless Rollback Center</strong></summary>
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 15-Tool 1-Click Integrations" width="100%" />
 </picture>
 </details>
 
@@ -107,22 +116,22 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 
 ---
 
-## Download & Install (`v0.6.3`)
+## Download & Install (`v0.7.0 GA`)
 
-GogoStudio ships with a **built-in delta hot-update engine** (~640 KB patches). Install the base binary once and it automatically updates in-app to the latest `v0.6.3+` in seconds.
+Fresh `v0.7.0` native installers come pre-loaded with the pinned **Ed25519** hot-update verifier and built-in delta updater (~700 KB patches).
 
 | Platform | Package | Direct Download |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon — M1/M2/M3/M4)** | DMG (~107 MB) | [Download arm64 DMG](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.4.2-arm64.dmg) |
-| **macOS (Intel)** | DMG (~111 MB) | [Download x64 DMG](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.4.2-x64.dmg) |
-| **Windows (64-bit Portable)** | ZIP (~120 MB) | [Download Win x64 ZIP](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.4.2-win-x64.zip) |
+| **macOS (Apple Silicon — M1/M2/M3/M4)** | DMG (~107 MB) | [Download v0.7.0 arm64 DMG](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.7.0-arm64.dmg) |
+| **macOS (Intel)** | DMG (~111 MB) | [Download v0.7.0 x64 DMG](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.7.0-x64.dmg) |
+| **Windows (64-bit Portable)** | ZIP (~116 MB) | [Download v0.7.0 Win x64 ZIP](https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/releases/GogoStudio-0.7.0-win-x64.zip) |
 
 Or visit the official download page: **[https://gogoapi.dev/download](https://gogoapi.dev/download)**
 
 <details>
 <summary><strong>First-Launch Tips (macOS Gatekeeper & Windows SmartScreen)</strong></summary>
 
-Public beta builds are not yet commercially notarized.
+Community builds are not yet commercially notarized.
 - **macOS**: After dragging `GogoStudio.app` into `/Applications`, if macOS says the app cannot be verified or is damaged, run once in Terminal:
   ```bash
   xattr -cr /Applications/GogoStudio.app
@@ -140,11 +149,11 @@ GogoStudio is completely usable without signing up. If you optionally sign in wi
 
 | Capability | Guest Mode / BYOK (Free) | GogoAPI Native Account (Optional) |
 | :--- | :---: | :---: |
-| Local AI Agent (Files, Diff Revert, Terminal, PDF/Office, Browser) | ✅ Full | ✅ Full |
-| 10+ Built-in & Custom WorkPacks | ✅ Full | ✅ Full |
+| Local AI Agent (Files, Diff Revert, `@file`, Terminal, BG Tasks, PDF/Office, Browser) | ✅ Full | ✅ Full |
+| MCP Servers (Stdio & HTTP) + 1-Click Local MCP Import + 3-Tier Skills | ✅ Full | ✅ Full |
 | 15-Tool 1-Click Config Sync, Protocol Guard & Lossless Rollback | ✅ Full | ✅ Full |
+| Workspace Trust Guard, 3-Tier Approval & OS Keychain / DPAPI Encryption | ✅ Full | ✅ Full |
 | Local 26-Week Heatmap, Model Breakdown & Turn Logs | ✅ Full | ✅ Full |
-| OS Keychain / DPAPI Encrypted Local Key Storage | ✅ Full | ✅ Full |
 | Global 1-Click Scenario Profiles (**Budget / Flagship**) & Tray Switch | — | ✅ Included |
 | Auto-Sync Latest Multi-Vendor Model Catalog + Live `tok/s` Telemetry | — | ✅ Included |
 | Cross-Tool Cloud Billing, Cache Savings & 26-Week Full-Device Heatmap | — | ✅ Included |
@@ -154,11 +163,11 @@ GogoStudio is completely usable without signing up. If you optionally sign in wi
 
 ## Security & Privacy
 
-- **Zero Telemetry on Your Keys or Code**: Your BYOK API keys, workspace files, and chat histories stay strictly on your local disk.
-- **Encrypted Key Storage**: API keys are encrypted at rest via `Electron safeStorage` (macOS Keychain / Windows DPAPI) with `0600` file permissions.
-- **Reversible Dotfile Edits**: Every first write creates a permanent `.bak.orig` snapshot (or `.gogo-created` marker for new files) so you can always restore to the exact untouched state.
+- **Workspace Trust Guard**: Project `.mcp.json` servers, rules, and project skills never auto-run until you inspect full commands & red-flagged injection env vars and explicitly trust that directory + SHA-256 hash.
+- **Ed25519 Signed Hot Updates**: Delta update bundles are verified against a hardcoded Ed25519 public key + SHA-256 + anti-downgrade check before extraction.
+- **Encrypted Local Secrets**: BYOK keys, MCP `env`/`headers`, and tokens are encrypted via `Electron safeStorage` (macOS Keychain / Windows DPAPI) with `0600` file permissions and zero upload.
 
-See [SECURITY.md](./SECURITY.md) for full details.
+See [SECURITY.md](./SECURITY.md) for the complete security architecture.
 
 ---
 

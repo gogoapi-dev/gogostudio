@@ -1,54 +1,44 @@
 # Changelog
 
-All notable milestone releases of **GogoStudio** are documented here. Minor polish updates ship automatically via the in-app delta hot-update engine.
+All notable milestone releases of **GogoStudio** are documented here. Minor polish updates ship automatically via the Ed25519-signed in-app delta hot-update engine.
+
+## v0.7.0 GA — 2026-11-28
+**MCP Ecosystem, 1-Click Local MCP Import, Skills System & GA Security Hardening**
+- **Full MCP Support (Stdio & Streamable HTTP)**: Connect external MCP servers with automatic macOS login-shell `PATH` hydration, Windows `.cmd` safe escaping, `Mcp-Session-Id` persistence, concurrent init deduplication, and process-group cleanup.
+- **1-Click Import from Local Tools**: Auto-scan and deduplicate existing `mcpServers` from **Claude Code, Cursor, Codex, and Windsurf** with checkbox preview and encrypted persistence.
+- **3-Tier Isolated Skills & Research Subagents**: Built-in (`code-audit`, `web-debug`, `release-check`), global (`~/.claude/skills`, `~/.gogostudio/skills`), and workspace skills (isolated so workspace skills never hijack built-in/global names).
+- **Composer `@file` Fuzzy Picker & Capability Pill**: Type `@` inside a mounted workspace to fuzzy-search and insert relative file paths; inspect active MCP servers & Skills right from the composer toolbar.
+- **Built-in Web Search, Background Tasks & BYOK Resilience**: Multi-engine `web_search` (`cn.bing.com` / `www.bing.com` / DuckDuckGo with 5-min cache), background dev-server task manager (`start` / `logs` / `stop` with process-group kill), Anthropic `thinking + signature` & DeepSeek `reasoning_content` replay, truncated tool-arg recovery, and Anthropic BYOK `max_tokens` auto-fallback.
+- **GA Security Hardening**:
+  - **Workspace Trust Guard**: Blocks untrusted `.mcp.json` / project rules / skills by `workspacePath + SHA-256`; previews full commands & highlights dangerous injection env vars (`NODE_OPTIONS`, `DYLD_*`, `LD_PRELOAD`, etc.) in red.
+  - **Ed25519-Signed Hot Updates**: Verifies delta bundles against a pinned Ed25519 public key + SHA-256 + anti-downgrade check; locks official `webOrigin` / `apiOrigin`.
+  - **3-Tier Approval & Anti-Exfiltration**: Distinct `always` / `dangerous-only` / `auto-workspace` semantics, per-MCP `trustedAutoApprove`, strict `file://` workspace preview isolation, DNS-resolved per-hop SSRF blocking in `fetch_webpage`, URL query/`#hash`/subdomain exfiltration guards, `save_memory` confirmation, and same-origin token isolation.
 
 ## v0.6.3 — 2026-11-27
 **UI Polish & Guest Creative Studios**
-- Opened **Canvas, Image & Video** studios for direct guest browsing and template preview (only Billing keeps the login gate). Clicking Generate or Sign In intercepts cleanly to trigger the native desktop login modal and auto-refreshes into the authenticated session.
-- Fixed custom BYOK model brand icons by matching model IDs first (`Claude`, `DeepSeek`, `GLM`, `Doubao`, `Qwen`, `Kimi`, `Gemini`, `Grok`, etc.) before falling back to provider `vendorKey`.
-- Polished `ModelPicker` custom provider groups with a `Server` icon + `protocol · count` header, removed duplicate protocol pills on rows, reused model guides for known models, and fixed bottom BYOK button clipping.
-- Aligned Overview KPI card heights with single-line non-wrapping token subtext and hid unused reload/popout buttons on guest-gated views.
+- Opened **Canvas, Image & Video** studios for direct guest browsing and template preview (only Billing keeps the login gate).
+- Fixed custom BYOK model brand icons by matching model IDs first (`Claude`, `DeepSeek`, `GLM`, `Doubao`, `Qwen`, `Kimi`, `Gemini`, `Grok`, etc.).
+- Polished `ModelPicker` custom provider groups and aligned Overview KPI card heights.
 
 ## v0.6.2 — 2026-11-27
 **Full Local Analytics for Guest & BYOK Mode**
-- Upgraded all 4 top Overview KPI cards for Guest/BYOK mode: active custom endpoint health probing & latency pill, split local token counts (`input / cache read / output`), real local cache hit rate, active days, streak & daily peak.
-- Enabled 26-week local contribution heatmap, 14-day trend bars, and 3-color stacked per-model breakdown (`Tokens / Turns` toggle + cross-filtering) without requiring cloud login.
-- Upgraded bottom tabs for Guest/BYOK mode into **Local Turn Logs** (click to jump directly into session), **Custom Endpoints**, and **Available Models**.
+- Upgraded all 4 top Overview KPI cards, 26-week local contribution heatmap, 14-day trend bars, 3-color stacked per-model breakdown, and clickable local turn logs for Guest/BYOK mode.
 
 ## v0.6.1 — 2026-11-27
 **BYOK Pre-Launch Security & Ergonomics Hardening**
-- **Protocol Compatibility Guard**: Tagged all 15 integrations (`anthropic`, `openai`, `openai-responses`, `both`); prevents mismatched BYOK writes and auto-skips incompatible tools during batch setup.
-- **OS-Level Key Encryption**: Encrypted `customProviders[].apiKey` and sensitive credentials via `Electron safeStorage` (macOS Keychain / Windows DPAPI) with `0600` file permissions.
-- **Dynamic Provider Naming**: Eliminated hardcoded `"GogoAPI"` names in generated configs and Cherry Studio deep links when writing custom BYOK endpoints.
-- **BYOK Quick Presets & Auto `/models` Fetch**: Added 1-click presets for DeepSeek, OpenAI, Anthropic, OpenRouter, SiliconFlow & Ollama, plus 1-click `/models` import on OpenAI-compatible endpoints.
-- **Exact Model+Provider Routing**: Synced `activeProviderId` on model selection to prevent routing collisions when duplicate model IDs exist across providers.
+- Protocol Compatibility Guard across all 15 integrations, OS Keychain/DPAPI encryption via `Electron safeStorage`, dynamic BYOK provider naming, 6 vendor presets & 1-click `/models` import.
 
 ## v0.6.0 — 2026-11-27
 **Guest Mode & BYOK Custom Providers**
-- Added **Guest Mode** ("Enter without signing in") and full **BYOK (Bring Your Own Key)** support for custom OpenAI (`/v1`) and Anthropic endpoints across Local Agent, WorkPacks, and 15 tool integrations.
-
-## v0.5.4 — 2026-11-27
-**Lossless Original Backup & JSONC Guard**
-- Snapshots true pre-GogoStudio original config files once as `.bak.orig` (never overwritten by later profile switches) and marks newly created configs with `.gogo-created` for clean removal on restore.
-- Added comment-safe JSONC stripping for tools whose config files contain comments or trailing commas.
-
-## v0.5.3 — 2026-11-27
-**Embedded Split-Pane Agent Browser**
-- Built-in managed browser pane inside the Agent workbench for live dynamic page inspection, form filling, session persistence, visual diagnosis, and 1-click user takeover.
+- Added Guest Mode ("Enter without signing in") and full BYOK support for custom OpenAI (`/v1`) and Anthropic endpoints.
 
 ## v0.5.1 — 2026-11-27
 **15-Tool 1-Click Setup, Global Profiles & Live Menu-Bar Panel**
-- Expanded 1-click integrations from 9 to 15 tools (added Qwen Code, OpenClaw, Cline, Factory Droid, Goose & Cherry Studio deep-link).
-- Added Global Scenario Profiles (**Budget Daily** vs **Flagship Power**) and live menu-bar Tray status panel.
+- Expanded 1-click integrations from 9 to 15 tools, added Global Scenario Profiles (`Budget` / `Flagship`) and live menu-bar Tray status panel.
 
 ## v0.4.12 — 2026-11-27
 **Native PDF/Office Parsing, Web Fetch & Live `tok/s`**
 - Native text & table extraction for PDF, Word (`.docx`), Excel (`.xlsx`), and PowerPoint (`.pptx`).
-- Added built-in read-only webpage reader (`fetch_webpage`) and real streaming `tok/s` telemetry in `ModelPicker`.
-
-## v0.4.5 — 2026-11-26
-**In-App Delta Hot-Update Engine**
-- Shipped ~500 KB delta hot updates over HK high-speed storage plus automatic long-context compaction.
 
 ## v0.4.2 — 2026-11-25
 **Initial macOS & Windows Release**
