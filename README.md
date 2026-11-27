@@ -26,11 +26,7 @@
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
-    <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 15-Tool 1-Click Integrations" width="100%" />
-  </picture>
+  <img src="./assets/gogostudio-demo.gif" alt="GogoStudio v0.6.3 Product Demo" width="100%" />
 </p>
 
 ## Why GogoStudio?
