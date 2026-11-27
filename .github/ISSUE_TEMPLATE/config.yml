@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Download Page / 官网高速下载
+    url: https://gogoapi.dev/download
+    about: Download macOS (arm64 / x64) & Windows builds with built-in hot updates.
+  - name: Documentation / 使用文档
+    url: https://gogoapi.dev/docs
+    about: Setup guides, protocol notes, and FAQ.

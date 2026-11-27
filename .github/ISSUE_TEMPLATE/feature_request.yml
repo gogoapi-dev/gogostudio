@@ -1,0 +1,19 @@
+name: Feature Request / 功能建议
+description: Propose a new feature or UX improvement for GogoStudio / 提交新功能或体验优化建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow / 想解决什么痛点？
+      placeholder: Describe what you are trying to do and where it feels slow or awkward...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Improvement / 期望的交互或功能
+      placeholder: Share your ideal UX or workflow...
+    validations:
+      required: true

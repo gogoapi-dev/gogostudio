@@ -1,0 +1,32 @@
+name: Request a New Tool Integration / 申请适配新 AI 编程工具
+description: Suggest another AI coding CLI or IDE for 1-click config sync & rollback / 申请新增一款工具的一键接入与回滚支持
+title: "[Tool Request]: "
+labels: ["tool-integration"]
+body:
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool Name & Homepage / 工具名称与官网
+      placeholder: "e.g. Aider / Continue / Windsurf / Zed (https://...)"
+    validations:
+      required: true
+  - type: input
+    id: config_path
+    attributes:
+      label: Config File Path(s) / 配置文件路径（如了解）
+      placeholder: "e.g. ~/.tool/config.toml or ~/.config/tool/settings.json"
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Supported API Protocol / 支持的接口协议
+      options:
+        - OpenAI Compatible (/v1)
+        - Anthropic (/v1/messages)
+        - OpenAI Responses API
+        - Both OpenAI & Anthropic
+        - Not sure
+  - type: textarea
+    id: schema
+    attributes:
+      label: Example Config Snippet (Redacted) / 示例配置结构（请勿贴真实密钥）
+      placeholder: Paste a redacted example config or link to official BYOK docs...

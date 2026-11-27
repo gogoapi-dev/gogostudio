@@ -1,0 +1,46 @@
+name: Bug Report / 问题反馈
+description: Report a bug in GogoStudio or a tool config integration / 反馈软件 Bug 或某款工具配置写入异常
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: GogoStudio Version / 版本号
+      placeholder: "e.g. v0.6.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System / 操作系统
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode / 使用模式
+      options:
+        - Guest Mode / BYOK (Custom OpenAI / Anthropic Provider)
+        - GogoAPI Native Account
+        - Standalone API Key Mode
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / 问题描述与复现步骤
+      placeholder: Describe the issue and steps to reproduce...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted Diagnostics (Optional) / 脱敏诊断信息（可选）
+      description: You can click "Copy Diagnostics" at the bottom of the Integrations tab (it automatically redacts API keys).
+      placeholder: Paste redacted diagnostics here (never paste raw API keys!)
