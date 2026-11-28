@@ -4,8 +4,8 @@
 
 # GogoStudio
 
-**免费原生桌面端 AI Agent 工作台（MCP · Skills · `@文件`）& 15 款 AI 编程工具一键配置管家**  
-*支持免登录与自定义 OpenAI / Anthropic / Ollama 接口（BYOK），零强制绑号，开箱即用。*
+**免费原生桌面端 AI Agent 工作台（MCP · Skills · `@文件`）& 16 款 AI 编程工具一键配置管家**  
+*支持免登录与自定义 OpenAI / Anthropic / Ollama 接口（BYOK），零强制绑号，零静默遥测。*
 
 <p>
   <a href="./README.md">English</a> ·
@@ -19,7 +19,8 @@
   <img src="https://img.shields.io/badge/平台-macOS%20(arm64%20%7C%20x64)%20%7C%20Windows%20(x64)-18181B?style=flat-square" alt="平台" />
   <img src="https://img.shields.io/badge/BYOK-OpenAI%20%7C%20Anthropic%20%7C%20Ollama-10B981?style=flat-square" alt="BYOK" />
   <img src="https://img.shields.io/badge/MCP%20%2B%20Skills-一键导入本机-7C3AED?style=flat-square" alt="MCP + Skills" />
-  <img src="https://img.shields.io/badge/一键接入-15%20款工具-2563EB?style=flat-square" alt="15 款工具" />
+  <img src="https://img.shields.io/badge/一键接入-16%20款工具-2563EB?style=flat-square" alt="16 款工具" />
+  <img src="https://img.shields.io/badge/隐私-零静默遥测-059669?style=flat-square" alt="零静默遥测" />
 </p>
 
 </div>
@@ -33,18 +34,18 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 如果你平时同时在用 **Claude Code、Codex、OpenCode、Cline、Qwen Code、Kimi Code、Qoder、Goose、Cherry Studio** 等 AI 编程工具，一定踩过这些坑：
 
 - 每换一次 Key 或模型，都要去翻十几个隐藏目录手动改 `.json` / `.toml` / `.yaml`（甚至带注释的 JSONC 和要求 `0600` 权限的凭据文件）
-- 手改配置时一不小心把原有的 **MCP、插件、快捷键或官方账号** 给覆盖没了
-- 每个桌面 AI 客户端都要把同一套 MCP 重新填一遍
-- 担心打开陌生仓库里的 `.mcp.json` 被静默执行命令或外传本地密钥
+- 手改配置时一不小心把原有的 **MCP、插件、快捷键或官方账号** 给覆盖没了，或者被工具往 `$HOME` 里塞满 `.bak` 伴生垃圾
+- 换工具时要把 Magpie / CC-Switch 里的供应商和本机 MCP 重新配一遍
+- 担心客户端在后台静默上报遥测、或打开陌生仓库里的 `.mcp.json` 被静默执行命令
 
 **GogoStudio（v0.7 正式版起）把这些痛点一次收进了一个经过安全加固的原生桌面端（macOS & Windows）：**
 
-1. **免登录 + 全功能 BYOK（永久免费）**：打开软件可直接免登录进入，接入你自己的 **DeepSeek / OpenAI / Anthropic / OpenRouter / 硅基流动 / 本地 Ollama**（6 款一键预设 + 自动拉取 `/models`），所有本地功能完整开放、零阉割。
-2. **15 款工具一键同步 + 无损回滚**：字段级合并绝不破坏原有 MCP / 快捷键与 JSONC 注释；首次写入永久留存 `.bak.orig` 原始快照；按协议防呆拦截误写；随时支持**单工具恢复**或**一键全部还原为接入前原状**。
+1. **免登录 + 全功能 BYOK + 只读一键迁移（永久免费）**：打开软件可直接免登录进入，接入你自己的 **DeepSeek / OpenAI / Anthropic / OpenRouter / 硅基流动 / 本地 Ollama**（6 款一键预设 + 自动拉取 `/models`），并支持**纯只读一键导入本机 Magpie / CC-Switch 供应商配置**（绝不改动源文件）。
+2. **16 款工具一键同步 + `$HOME` 零污染备份仓**：字段级合并（覆盖 **Claude Code、Codex、DeepSeek Harness、Pi Coding Agent** 等 16 款）绝不破坏原有 MCP / 快捷键与 JSONC 注释；所有备份统一隔离收纳在 `~/.gogostudio/backups/`，绝不弄脏 `$HOME` 目录、绝不后台复活已删配置，支持**单工具或一键全部还原**。
 3. **完整 MCP 生态 + 一键导入本机已有 MCP**：同时支持 **Stdio** 与 **Streamable HTTP**（自动补齐 macOS 登录 Shell `PATH`、兼容 Windows `.cmd`、透传 `Mcp-Session-Id`）；支持一键扫描并去重导入你本机 **Claude Code / Cursor / Codex / Windsurf** 里已配好的 MCP 服务，免重复折腾。
-4. **真·原生本地 AI Agent 工作台（`@文件` · Skills · 联网搜索 · 后台任务）**：挂载任意本地目录即可红绿行级 Diff 改代码并一键撤销；输入 `@` 模糊检索并插入项目文件；内置**三层隔离 Skills 技能体系**（内置 / 全局 / 项目）、**只读调研子代理**、**后台长驻任务管理**（起 dev server 看实时日志/按进程组清理）、**原生解析 PDF / Word / Excel / PPT**、多引擎联网搜索与内置分屏沙箱浏览器。
-5. **GA 级安全防线**：**项目级信任守卫**（打开陌生仓库绝不自动启动 `.mcp.json`，弹窗完整展示命令并对 `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD` 等高危注入环境变量标红告警）；真实分层的**三级审批策略**；**Ed25519 数字签名**热更新校验；**macOS Keychain / Windows DPAPI** 系统级加密（`0600` 权限）与逐跳 DNS 解析 **SSRF 防护**。
-6. **本机 Token 统计与 26 周贡献热力图**：即使完全免登录使用 BYOK，概览页也完整提供本机 `新入 / 缓读 / 输出` Token 构成、按模型三色堆叠分布、26 周活跃网格与本机对话明细。
+4. **分层多模型 Agent & 首字前主备 Fallback（`@文件` · Skills · 后台任务）**：挂载目录即可行级 Diff 改代码并撤销；支持将 **研究子代理** 独立路由给 DeepSeek/GLM 等便宜快模型、为纯文本主模型自动委派并缓存 **视觉辅助看图**、在客户端调用层绑定 **首字输出前自动主备 Fallback**（绝不开本地反代端口）与模型别名；内置三层隔离 Skills、后台任务管理与 PDF/Office 原生解析。
+5. **零静默遥测 + 本地外发请求透明日志**：默认彻底移除后台心跳与匿名设备追踪，设置页内置**纯内存 50 条外发请求透明日志**（自动剥离 Key/Query，随时抓包核验）；配合 **项目级信任守卫**（对 `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD` 标红告警）、**Ed25519 数字签名**热更新、**Keychain / DPAPI** 系统加密（`0600`）、闲置 WebView 进程释放（空载约 `163 MB`）与逐跳 DNS **SSRF 防护**。
+6. **本机 26 周热力图 & Token/TPS 热敏小票**：免登录纯 BYOK 同样提供完整本地统计（主模型 / 子代理 / 视觉调用独立分账），并支持一键生成 **2x 高清锯齿热敏实测小票 PNG**（印出实测 `tok/s`、首字延迟 `TTFT` 与缓存命中率）。
 
 ---
 
@@ -61,12 +62,12 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 </details>
 
 <details>
-<summary><strong>15 款主流工具一键接入与无损回滚中心</strong></summary>
+<summary><strong>16 款主流工具一键接入与无损回滚中心</strong></summary>
 <br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 15 款工具一键接入" width="100%" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 16 款工具一键接入" width="100%" />
 </picture>
 </details>
 
@@ -92,13 +93,14 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 
 ---
 
-## 支持一键接入与回滚的 15 款工具
+## 支持一键接入与回滚的 16 款工具
 
 | 工具 | 配置文件路径 | 协议要求 | 写入保护机制 |
 | :--- | :--- | :---: | :--- |
 | **Claude Code CLI** | `~/.claude/settings.json` | `anthropic` | 保留原配置，自动映射 Sonnet / Opus / Haiku 默认模型 |
 | **Codex / ChatGPT CLI** | `~/.codex/config.toml`、`auth.json`、模型目录 | `openai-responses` | 保留原有 MCP、插件与 Skills，同步完整模型目录 JSON |
 | **DeepSeek Harness** | `~/.dsh/profiles/desktop/cordis.patch.yml`、`.credentials.yaml` | `openai` | 保留原官方账号，凭据文件强制 `0600` 权限 |
+| **Pi Coding Agent** | `~/.pi/agent/models.json` | `both` | 注入自定义供应商与模型列表（`0600` 权限），保留原有配置 |
 | **OpenCode** | `~/.config/opencode/opencode.json` | `openai` | 增量合并供应商并开启 `setCacheKey: true` |
 | **Cline (CLI & VS Code)** | `~/.cline/data/settings/providers.json`、`models.json` | `openai` | 写入 `openai-compatible` 与完整模型列表 |
 | **Qwen Code CLI** | `~/.qwen/settings.json` | `openai` | 保留原有 `modelProviders`，打开 `qwen` 直接可用 |
@@ -151,12 +153,12 @@ GogoStudio 本身完全免登录免费使用；如果你需要一站式多模型
 | :--- | :---: | :---: |
 | 本地 Agent（Diff 撤销、`@文件`、终端审批、后台任务、PDF/Office、沙箱浏览器） | ✅ 完整可用 | ✅ 完整可用 |
 | MCP 服务（Stdio/HTTP）+ 一键导入本机已有 MCP + 三层隔离 Skills | ✅ 完整可用 | ✅ 完整可用 |
-| 15 款工具一键接入、协议兼容保护与无损回滚中心 | ✅ 完整可用 | ✅ 完整可用 |
-| 项目级信任守卫、三级审批与 Keychain / DPAPI 系统级加密 | ✅ 完整可用 | ✅ 完整可用 |
-| 本机 26 周贡献热力图、三色模型构成与本机明细 | ✅ 完整可用 | ✅ 完整可用 |
+| 16 款工具一键接入、只读导入 Magpie/CC-Switch 与 `$HOME` 隔离备份仓 | ✅ 完整可用 | ✅ 完整可用 |
+| 零静默遥测、外发请求透明日志、项目信任守卫与 Keychain 系统加密 | ✅ 完整可用 | ✅ 完整可用 |
+| 本机 26 周热力图、分层子代理/视觉路由、首字前 Fallback 与热敏小票 | ✅ 完整可用 | ✅ 完整可用 |
 | 全局「省钱主力档 / 满血攻坚档」一键切档与系统菜单栏托盘切档 | — | ✅ 原生支持 |
 | 自动同步最新全模型目录与真实流式 `tok/s` 测速 | — | ✅ 原生支持 |
-| 跨 15 款工具全端云端账单、真实缓存省钱统计与 26 周全端热力图 | — | ✅ 原生支持 |
+| 跨 16 款工具全端云端账单、真实缓存省钱统计与 26 周全端热力图 | — | ✅ 原生支持 |
 | 无限画布 / 灵感生图 / 影视视频（免登录可自由浏览预览） | 👀 免登录逛界面 | ✅ 点击即生成（新号赠 ¥1 体验金） |
 
 ---

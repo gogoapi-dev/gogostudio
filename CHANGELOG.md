@@ -1,6 +1,28 @@
 # Changelog
 
-All notable milestone releases of **GogoStudio** are documented here. Minor polish updates ship automatically via the Ed25519-signed in-app delta hot-update engine.
+All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.7.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~700 KB) on top of the `v0.7.0` base binary.
+
+## v0.7.6 (Hot Update) — 2026-11-28
+**Production Bundle Minification & Clean Packaging**
+- Enabled `esbuild --minify --legal-comments=none` across Electron main/preload/boot bundles (`main.cjs` reduced from 483 KB to 295 KB) with strict zero-sourcemap enforcement and whitelisted hot-update packing.
+
+## v0.7.5 (Hot Update) — 2026-11-28
+**Read-Only Magpie/CC-Switch Import, Pi Coding Agent (#16) & Layered Multi-Model Routing**
+- **1-Click Read-Only Provider Import**: Auto-scan local `Magpie` and `CC-Switch` configs (strictly read-only, zero mutations to source files) with deduplication preview and `safeStorage` encrypted import.
+- **16th Supported Tool — Pi Coding Agent**: Native `~/.pi/agent/models.json` sync (`0600` permissions, isolated backup vault).
+- **Layered Subagent & Vision Helper Routing**: Route `research` subagents to fast/cheap BYOK models (with graceful fallback) and auto-delegate images for text-only main models with cached `visionSummary` and split local token accounting.
+- **Pre-TTFT Client-Side Fallback & Model Aliases**: Automatic fallback to a secondary BYOK endpoint only before the first output token on `429 / 5xx` (zero local proxy ports), plus custom `Model Alias` mapping.
+
+## v0.7.4 (Hot Update) — 2026-11-28
+**Zero Silent Telemetry, Live Outbound Audit Log, Clean `$HOME` Backup Vault & Thermal Receipt**
+- **Zero Silent Telemetry + Outbound Audit Log**: Permanently removed background heartbeat telemetry & `install-id.txt`; added a zero-persistence, in-memory 50-entry outbound request audit log in Settings (strictly strips keys, tokens, headers & query strings).
+- **Clean `$HOME` Backup Vault**: Isolated all external tool backups into `~/.gogostudio/backups/<toolId>/` so user tool directories stay spotless; restore cleans up legacy sidecar backups too.
+- **Memory & Idle WebView Reclamation**: Automatic hibernation of idle creative `<webview>` panes (`~163 MB` total across 4 processes idle) + live process memory diagnostics & 1-click cache clear (preserving login cookies).
+- **Token & TPS Thermal Receipt (PNG)**: 2x Retina serrated thermal receipt card (`tok/s`, `TTFT`, cache hit rate, token breakdown) with 1-click copy (`⌘V`) and PNG download.
+
+## v0.7.1 – v0.7.3 (Hot Updates) — 2026-11-28
+**Composer & Managed Browser Ergonomics**
+- Refined adaptive single-row composer toolbar, GogoStudio dot-paper canvas tray, 14px sculpted browser frame, and warm cinnabar-amber control aura.
 
 ## v0.7.0 GA — 2026-11-28
 **MCP Ecosystem, 1-Click Local MCP Import, Skills System & GA Security Hardening**

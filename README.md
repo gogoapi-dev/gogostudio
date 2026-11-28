@@ -4,8 +4,8 @@
 
 # GogoStudio
 
-**Free native desktop AI Agent workbench (MCP · Skills · `@file`) & 1-click config manager for 15 AI coding tools.**  
-*Guest Mode & BYOK (OpenAI / Anthropic / Ollama) supported out of the box — zero forced sign-in.*
+**Free native desktop AI Agent workbench (MCP · Skills · `@file`) & 1-click config manager for 16 AI coding tools.**  
+*Guest Mode & BYOK (OpenAI / Anthropic / Ollama) supported out of the box — zero forced sign-in, zero silent telemetry.*
 
 <p>
   <strong>English</strong> ·
@@ -19,7 +19,8 @@
   <img src="https://img.shields.io/badge/platform-macOS%20(arm64%20%7C%20x64)%20%7C%20Windows%20(x64)-18181B?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/BYOK-OpenAI%20%7C%20Anthropic%20%7C%20Ollama-10B981?style=flat-square" alt="BYOK" />
   <img src="https://img.shields.io/badge/MCP%20%2B%20Skills-1--Click%20Import-7C3AED?style=flat-square" alt="MCP + Skills" />
-  <img src="https://img.shields.io/badge/1--Click%20Tools-15%20Clients-2563EB?style=flat-square" alt="15 Tools" />
+  <img src="https://img.shields.io/badge/1--Click%20Tools-16%20Clients-2563EB?style=flat-square" alt="16 Tools" />
+  <img src="https://img.shields.io/badge/Privacy-Zero%20Silent%20Telemetry-059669?style=flat-square" alt="Zero Telemetry" />
 </p>
 
 </div>
@@ -32,19 +33,19 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 
 If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Qwen Code, Kimi Code, Qoder, Goose, Cherry Studio** — you already know the pain:
 
-- Hunting down 15 different hidden config paths (`.json`, `.toml`, `.yaml`, `JSONC` with comments, `0600` credentials files)
-- Breaking existing MCP servers, plugins, or keybindings when hand-editing dotfiles
-- Re-configuring the same MCP servers over and over in every desktop AI client
-- Worrying about untrusted repos hiding malicious `.mcp.json` commands or leaking local secrets
+- Hunting down 16 different hidden config paths (`.json`, `.toml`, `.yaml`, `JSONC` with comments, `0600` credentials files)
+- Breaking existing MCP servers, plugins, or keybindings — or polluting `$HOME` dotfiles with `.bak` clutter
+- Re-configuring the same providers and MCP servers over and over across desktop AI clients
+- Worrying about silent telemetry heartbeats, untrusted `.mcp.json` commands, or leaking local secrets
 
 **GogoStudio (v0.7 GA+) solves all of this in one lightweight, security-hardened native desktop app (macOS & Windows):**
 
-1. **Guest Mode & Full BYOK (Free Forever)** — Launch without an account, plug in your own **OpenAI / Anthropic / DeepSeek / OpenRouter / SiliconFlow / Ollama** endpoints (6 one-click presets + auto `/models` fetch), and use every local feature free.
-2. **15-Tool 1-Click Sync + Lossless Rollback** — Surgical field-level merging preserves your MCP servers, shortcuts, and JSONC comments; snapshots the true original file (`.bak.orig`) once before writing; enforces per-tool protocol guards (`anthropic`, `openai`, `openai-responses`, `both`); and supports **1-click per-tool or full rollback**.
+1. **Guest Mode, Full BYOK & Read-Only Migration (Free Forever)** — Launch without an account, plug in your own **OpenAI / Anthropic / DeepSeek / OpenRouter / SiliconFlow / Ollama** endpoints (6 one-click presets + auto `/models` fetch), or **read-only import** existing providers from **Magpie** and **CC-Switch** without touching source files.
+2. **16-Tool 1-Click Sync + Clean `$HOME` Backup Vault** — Surgical field-level merging (including **Claude Code, Codex, DeepSeek Harness, Pi Coding Agent**, etc.) preserves your MCP servers, shortcuts, and JSONC comments; isolates all backups in `~/.gogostudio/backups/` (zero `$HOME` pollution); never silently resurrects deleted configs; and supports **1-click per-tool or full rollback**.
 3. **Full MCP Ecosystem + 1-Click Local MCP Import** — Supports both **Stdio** and **Streamable HTTP** MCP servers (`Mcp-Session-Id` aware, macOS login-shell `PATH` hydrated, Windows `.cmd` safe). Click **Import from Local Tools** to auto-discover & deduplicate existing MCP servers from **Claude Code, Cursor, Codex, and Windsurf** in 3 seconds.
-4. **Native Local AI Agent Workbench (`@file` · Skills · Web Search · BG Tasks)** — Mount any folder for line-level red/green Diff editing with persistent revert, type `@` to fuzzy-insert workspace files, load **3-tier isolated Skills** (built-in / global / workspace), run **Research Subagents**, manage **background dev servers** with live logs & process-group cleanup, parse **PDF / Word / Excel / PPT** natively, search the web, and inspect live pages in a split-pane sandboxed browser.
-5. **GA-Grade Security Architecture** — **Workspace Trust Guard** blocks untrusted `.mcp.json` / project rules until you review full commands & red-flagged injection env vars (`NODE_OPTIONS`, `DYLD_*`, `LD_PRELOAD`, etc.); **3-tier approval modes**; **Ed25519 cryptographically signed** hot updates; **OS Keychain / DPAPI** encrypted secrets (`0600`); and DNS-resolved **SSRF** protection.
-6. **Local 26-Week Heatmap & Analytics** — Even in Guest/BYOK mode, get full local token breakdown (`input / cache read / output`), 3-color per-model stacked charts, turn logs, and a GitHub-style 26-week activity grid.
+4. **Layered Multi-Model Agent & Pre-TTFT Fallback (`@file` · Skills · BG Tasks)** — Mount any folder for line-level red/green Diff editing with persistent revert, route **Research Subagents** to fast/cheap models (e.g., DeepSeek/GLM), auto-delegate screenshots to a cached **Vision Helper** for text-only main models, bind a client-side **pre-TTFT Fallback** (zero local proxy port), load **3-tier isolated Skills**, parse **PDF / Word / Excel / PPT**, and inspect live pages in a split-pane browser.
+5. **Zero Silent Telemetry & Live Outbound Audit Log** — Zero background heartbeats or anonymous device tracking. Inspect the last 50 outbound requests (origin, path, status, latency — keys/queries strictly stripped) live in memory inside Settings, alongside **Workspace Trust Guard** (red-flagging `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD`), **Ed25519-signed** hot updates, **OS Keychain / DPAPI** (`0600`), idle WebView memory reclamation (`~163 MB` idle), and DNS-resolved **SSRF** protection.
+6. **Local 26-Week Heatmap & Token/TPS Thermal Receipt** — Even in Guest/BYOK mode, get split per-model token breakdown (`input / cache read / output`, subagent & vision accounted separately), 26-week activity grid, and 1-click **2x Retina Token & TPS Thermal Receipt** PNG export (`tok/s`, `TTFT`, cache hit rate).
 
 ---
 
@@ -61,12 +62,12 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 </details>
 
 <details>
-<summary><strong>15-Tool 1-Click Integrations & Lossless Rollback Center</strong></summary>
+<summary><strong>16-Tool 1-Click Integrations & Lossless Rollback Center</strong></summary>
 <br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 15-Tool 1-Click Integrations" width="100%" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 16-Tool 1-Click Integrations" width="100%" />
 </picture>
 </details>
 
@@ -92,13 +93,14 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 
 ---
 
-## 15 Supported AI Coding & Office Tools (1-Click Sync + Rollback)
+## 16 Supported AI Coding & Office Tools (1-Click Sync + Rollback)
 
 | Tool | Config Target | Protocol | Key Behavior |
 | :--- | :--- | :---: | :--- |
 | **Claude Code CLI** | `~/.claude/settings.json` | `anthropic` | Preserves existing settings; maps Sonnet / Opus / Haiku defaults |
 | **Codex / ChatGPT CLI** | `~/.codex/config.toml`, `auth.json`, model catalog | `openai-responses` | Preserves MCP/plugins/skills; syncs full model catalog JSON |
 | **DeepSeek Harness** | `~/.dsh/profiles/desktop/cordis.patch.yml`, `.credentials.yaml` | `openai` | Preserves official account; writes `0600` credentials safely |
+| **Pi Coding Agent** | `~/.pi/agent/models.json` | `both` | Injects custom provider & model catalog (`0600`), preserves existing entries |
 | **OpenCode** | `~/.config/opencode/opencode.json` | `openai` | Appends provider block with `setCacheKey: true` |
 | **Cline (CLI & VS Code)** | `~/.cline/data/settings/providers.json`, `models.json` | `openai` | Configures `openai-compatible` provider + model catalog |
 | **Qwen Code CLI** | `~/.qwen/settings.json` | `openai` | Preserves existing `modelProviders`; skips login screen |
@@ -151,9 +153,9 @@ GogoStudio is completely usable without signing up. If you optionally sign in wi
 | :--- | :---: | :---: |
 | Local AI Agent (Files, Diff Revert, `@file`, Terminal, BG Tasks, PDF/Office, Browser) | ✅ Full | ✅ Full |
 | MCP Servers (Stdio & HTTP) + 1-Click Local MCP Import + 3-Tier Skills | ✅ Full | ✅ Full |
-| 15-Tool 1-Click Config Sync, Protocol Guard & Lossless Rollback | ✅ Full | ✅ Full |
-| Workspace Trust Guard, 3-Tier Approval & OS Keychain / DPAPI Encryption | ✅ Full | ✅ Full |
-| Local 26-Week Heatmap, Model Breakdown & Turn Logs | ✅ Full | ✅ Full |
+| 16-Tool 1-Click Config Sync, Read-Only Magpie/CC-Switch Import & Clean Backup Vault | ✅ Full | ✅ Full |
+| Zero Silent Telemetry, Live Outbound Audit Log, Workspace Trust & Keychain Encryption | ✅ Full | ✅ Full |
+| Local 26-Week Heatmap, Layered Subagent/Vision Routing & Token/TPS Thermal Receipt | ✅ Full | ✅ Full |
 | Global 1-Click Scenario Profiles (**Budget / Flagship**) & Tray Switch | — | ✅ Included |
 | Auto-Sync Latest Multi-Vendor Model Catalog + Live `tok/s` Telemetry | — | ✅ Included |
 | Cross-Tool Cloud Billing, Cache Savings & 26-Week Full-Device Heatmap | — | ✅ Included |
