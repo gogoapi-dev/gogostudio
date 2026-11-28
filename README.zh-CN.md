@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/版本-v0.7.0%20GA-BE3B28?style=flat-square" alt="v0.7.0 GA" /></a>
+  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgogoapi.dev%2Freleases%2Flatest.json&query=%24.version&prefix=v&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=BE3B28&style=flat-square" alt="最新版本" /></a>
   <img src="https://img.shields.io/badge/平台-macOS%20(arm64%20%7C%20x64)%20%7C%20Windows%20(x64)-18181B?style=flat-square" alt="平台" />
   <img src="https://img.shields.io/badge/BYOK-OpenAI%20%7C%20Anthropic%20%7C%20Ollama-10B981?style=flat-square" alt="BYOK" />
   <img src="https://img.shields.io/badge/MCP%20%2B%20Skills-一键导入本机-7C3AED?style=flat-square" alt="MCP + Skills" />
@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 - 每个桌面 AI 客户端都要把同一套 MCP 重新填一遍
 - 担心打开陌生仓库里的 `.mcp.json` 被静默执行命令或外传本地密钥
 
-**GogoStudio v0.7.0 正式版把这些痛点一次收进了一个经过安全加固的原生桌面端（macOS & Windows）：**
+**GogoStudio（v0.7 正式版起）把这些痛点一次收进了一个经过安全加固的原生桌面端（macOS & Windows）：**
 
 1. **免登录 + 全功能 BYOK（永久免费）**：打开软件可直接免登录进入，接入你自己的 **DeepSeek / OpenAI / Anthropic / OpenRouter / 硅基流动 / 本地 Ollama**（6 款一键预设 + 自动拉取 `/models`），所有本地功能完整开放、零阉割。
 2. **15 款工具一键同步 + 无损回滚**：字段级合并绝不破坏原有 MCP / 快捷键与 JSONC 注释；首次写入永久留存 `.bak.orig` 原始快照；按协议防呆拦截误写；随时支持**单工具恢复**或**一键全部还原为接入前原状**。
@@ -116,9 +116,9 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 
 ---
 
-## 下载安装（最新 `v0.7.0 GA` 正式版）
+## 下载安装（`v0.7` 底座 · 启动自动热更至最新 `v0.7.x`）
 
-全新 `v0.7.0` 基础安装包内置 **Ed25519 数字签名增量热更新引擎**（约 700 KB 补丁，香港高速对象存储分发），安装即享最新全部功能，后续更新秒级静默完成。
+本安装包为 `v0.7.0` 原生底座，内置 **Ed25519 数字签名增量热更新引擎**（约 700 KB 补丁，香港高速对象存储分发）——首次安装启动后几秒内即自动无感升级至最新 `v0.7.x` 补丁，日常小版本更新无需反复重新下载安装包。
 
 | 系统平台 | 安装包类型 | 高速直链下载 |
 | :--- | :--- | :--- |

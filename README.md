@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/version-v0.7.0%20GA-BE3B28?style=flat-square" alt="Version v0.7.0 GA" /></a>
+  <a href="https://github.com/gogoapi-dev/gogostudio/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgogoapi.dev%2Freleases%2Flatest.json&query=%24.version&prefix=v&label=latest&color=BE3B28&style=flat-square" alt="Latest Version" /></a>
   <img src="https://img.shields.io/badge/platform-macOS%20(arm64%20%7C%20x64)%20%7C%20Windows%20(x64)-18181B?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/BYOK-OpenAI%20%7C%20Anthropic%20%7C%20Ollama-10B981?style=flat-square" alt="BYOK" />
   <img src="https://img.shields.io/badge/MCP%20%2B%20Skills-1--Click%20Import-7C3AED?style=flat-square" alt="MCP + Skills" />
@@ -37,7 +37,7 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 - Re-configuring the same MCP servers over and over in every desktop AI client
 - Worrying about untrusted repos hiding malicious `.mcp.json` commands or leaking local secrets
 
-**GogoStudio v0.7.0 GA solves all of this in one lightweight, security-hardened native desktop app (macOS & Windows):**
+**GogoStudio (v0.7 GA+) solves all of this in one lightweight, security-hardened native desktop app (macOS & Windows):**
 
 1. **Guest Mode & Full BYOK (Free Forever)** — Launch without an account, plug in your own **OpenAI / Anthropic / DeepSeek / OpenRouter / SiliconFlow / Ollama** endpoints (6 one-click presets + auto `/models` fetch), and use every local feature free.
 2. **15-Tool 1-Click Sync + Lossless Rollback** — Surgical field-level merging preserves your MCP servers, shortcuts, and JSONC comments; snapshots the true original file (`.bak.orig`) once before writing; enforces per-tool protocol guards (`anthropic`, `openai`, `openai-responses`, `both`); and supports **1-click per-tool or full rollback**.
@@ -116,9 +116,9 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 
 ---
 
-## Download & Install (`v0.7.0 GA`)
+## Download & Install (`v0.7` Base · Auto Hot-Updates to Latest `v0.7.x`)
 
-Fresh `v0.7.0` native installers come pre-loaded with the pinned **Ed25519** hot-update verifier and built-in delta updater (~700 KB patches).
+Install the `v0.7.0` base binary once — on first launch GogoStudio automatically verifies and applies the latest **Ed25519-signed** `v0.7.x` delta hot-update patch (~700 KB) in seconds, with no reinstall needed.
 
 | Platform | Package | Direct Download |
 | :--- | :--- | :--- |
