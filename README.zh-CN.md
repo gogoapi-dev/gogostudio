@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 1. **免登录 + 全功能 BYOK + 只读一键迁移（永久免费）**：打开软件可直接免登录进入，接入你自己的 **DeepSeek / OpenAI / Anthropic / OpenRouter / 硅基流动 / 本地 Ollama**（6 款一键预设 + 自动拉取 `/models`），并支持**纯只读一键导入本机 Magpie / CC-Switch 供应商配置**（绝不改动源文件）。
 2. **16 款工具一键同步 + `$HOME` 零污染备份仓**：字段级合并（覆盖 **Claude Code、Codex、DeepSeek Harness、Pi Coding Agent** 等 16 款）绝不破坏原有 MCP / 快捷键与 JSONC 注释；所有备份统一隔离收纳在 `~/.gogostudio/backups/`，绝不弄脏 `$HOME` 目录、绝不后台复活已删配置，支持**单工具或一键全部还原**。
 3. **完整 MCP 生态 + 一键导入本机已有 MCP**：同时支持 **Stdio** 与 **Streamable HTTP**（自动补齐 macOS 登录 Shell `PATH`、兼容 Windows `.cmd`、透传 `Mcp-Session-Id`）；支持一键扫描并去重导入你本机 **Claude Code / Cursor / Codex / Windsurf** 里已配好的 MCP 服务，免重复折腾。
-4. **分层多模型 Agent & 首字前主备 Fallback（`@文件` · Skills · 后台任务）**：挂载目录即可行级 Diff 改代码并撤销；支持将 **研究子代理** 独立路由给 DeepSeek/GLM 等便宜快模型、为纯文本主模型自动委派并缓存 **视觉辅助看图**、在客户端调用层绑定 **首字输出前自动主备 Fallback**（绝不开本地反代端口）与模型别名；内置三层隔离 Skills、后台任务管理与 PDF/Office 原生解析。
+4. **分层多模型 Agent、实时语音听写 & 通顶分屏浏览器（`@文件` · Skills · 后台任务）**：挂载目录即可行级 Diff 改代码并撤销；支持 **双活实时语音听写**（`~220ms` 延迟、停顿自动分句上屏）、将 **研究子代理** 独立路由给 DeepSeek/GLM 等便宜快模型、为纯文本主模型自动委派并缓存 **视觉辅助看图**、在客户端调用层绑定 **首字输出前自动主备 Fallback**（绝不开本地反代端口）与模型别名；内置三层隔离 Skills、后台任务管理、PDF/Office 原生解析与**通顶贴边内置分屏浏览器（支持 Electron CDP 网页暗黑模式自动适配）**。
 5. **零静默遥测 + 本地外发请求透明日志**：默认彻底移除后台心跳与匿名设备追踪，设置页内置**纯内存 50 条外发请求透明日志**（自动剥离 Key/Query，随时抓包核验）；配合 **项目级信任守卫**（对 `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD` 标红告警）、**Ed25519 数字签名**热更新、**Keychain / DPAPI** 系统加密（`0600`）、闲置 WebView 进程释放（空载约 `163 MB`）与逐跳 DNS **SSRF 防护**。
 6. **本机 26 周热力图 & Token/TPS 热敏小票**：免登录纯 BYOK 同样提供完整本地统计（主模型 / 子代理 / 视觉调用独立分账），并支持一键生成 **2x 高清锯齿热敏实测小票 PNG**（印出实测 `tok/s`、首字延迟 `TTFT` 与缓存命中率）。
 

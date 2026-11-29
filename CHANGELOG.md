@@ -2,6 +2,12 @@
 
 All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.7.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~700 KB) on top of the `v0.7.0` base binary.
 
+## v0.7.7 (Hot Update) — 2026-11-29
+**Real-Time Voice Dictation, Full-Height Browser Split & Warm Charcoal Workbench**
+- **Real-Time Continuous Voice Dictation**: Dual-engine STT (`SenseVoiceSmall` primary + `Groq Whisper` automatic failover, ~220 ms latency) with VAD auto-segmentation, live typing as you speak, terracotta mic stop control, and silence energy gating to filter background noise.
+- **Seamless Full-Height Right Browser Split**: Edge-to-edge 46px tab bar aligned with the main titlebar, compact domain address bar, minimal floating takeover capsule, and automatic Electron CDP dark-mode sync with 1-click toggle.
+- **Warm Charcoal Workbench & Two-State Layered Composer**: Refined warm charcoal dark palette, borderless top navigation, two-state layered composer (workspace tray on empty session / focused single card in active chat), vendor logos preserved on `ModelPicker`, Skills & Plugins moved to the left sidebar, and browser toggle moved to the titlebar.
+
 ## v0.7.6 (Hot Update) — 2026-11-28
 **Production Bundle Minification & Clean Packaging**
 - Enabled `esbuild --minify --legal-comments=none` across Electron main/preload/boot bundles (`main.cjs` reduced from 483 KB to 295 KB) with strict zero-sourcemap enforcement and whitelisted hot-update packing.
