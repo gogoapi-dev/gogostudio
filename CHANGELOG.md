@@ -1,6 +1,18 @@
 # Changelog
 
-All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.7.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~700 KB) on top of the `v0.7.0` base binary.
+All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.8.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~750 KB) on top of the `v0.7.0` base binary.
+
+## v0.8.1 (Hot Update) — 2026-12-01
+**6 Flagship Executable WorkPacks, Pre-flight Tool Probe Sheet, Built-in Local Python Helpers & Verified Turn Receipts**
+- **6 Flagship Executable Engines + 6 Quick Workflows**: Rebuilt `WorkPacks` with semantic Lucide icons, mini execution pipeline strips, and a **Pre-flight Launch Sheet** (folder picker, zero-copy file drag-drop, heterogeneous dual-model selector, execution modes, Dry-Run safety lock & direct send) covering:
+  1. `Web Self-Heal Loop` (start dev server → inspect & capture errors in built-in browser → red/green Diff fix → visual re-verify & revert)
+  2. `Dual-Model Review` (heterogeneous draft model + independent blind-review model via `spawn_subagent` explicit `model` override, P0/P1/P2 checklist)
+  3. `Bilingual PDF Lab` (layout-preserving bilingual HTML/print-PDF translation with zero-CDN compiler)
+  4. `Media-to-Notes & Clips` (local audio/video transcription + zero-vision-token FFmpeg keyframe capture into illustrated Markdown notes)
+  5. `Repo Explorer & Spec Pilot` (architecture map + Mermaid diagram + spec-before-code workflow)
+  6. `Zero-Cloud Safe Kit` (local Python/FFmpeg batch processing with electronic PDF seal check, Dry-Run table, outbound network audit & 1-click revert)
+- **200ms Local Runtime Probe & 3 Built-in Stdlib Python Scripts**: Automatically detects local `Python 3 / FFmpeg / Whisper / Git / Node.js` versions in Pre-flight with OS-matched 1-click copy install hints, and ships 3 zero-dependency stdlib Python helpers (`check_pdf_seal.py`, `extract_keyframes.py`, `build_bilingual_html.py`) over delta hot-update.
+- **Verified Turn Thermal Receipt**: Added a subtle **Print Turn Receipt** action beside **Revert Turn** exporting a 2× PNG thermal receipt stamped with real verified session badges (`BATON RELAY`, `DUAL-MODEL REVIEW`, `ZERO-CLOUD · LOCAL SCRIPT ONLY`, `PROMPT CACHE HIT`).
 
 ## v0.8.0 (Milestone Hot Update) — 2026-11-30
 **Infinite Thread & Invisible Epoch Relay (Native `gogo-baton@0.1.0` Engine) + 1-Click Claude Code Hooks**
