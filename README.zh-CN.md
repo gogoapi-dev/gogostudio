@@ -28,7 +28,15 @@
 
 ---
 
-https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
+<div align="center">
+  <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4" title="观看 55 秒 GogoStudio v0.8.0 旗舰有声宣传片">
+    <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-poster.jpg" width="100%" alt="GogoStudio v0.8.0 55 秒有声旗舰宣传片 — 无限单对话 / 16 款 CLI / 163MB 轻量" />
+  </a>
+  <p>
+    ▶️ <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>点击播放 55 秒 GogoStudio v0.8.0 旗舰宣传片（1080p 有声解说）</strong></a> ·
+    <a href="https://gogoapi.dev/download"><strong>官网内嵌播放与高速直链下载</strong></a>
+  </p>
+</div>
 
 ## 为什么做 GogoStudio？
 
@@ -54,22 +62,22 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 ## 界面预览
 
 <details open>
-<summary><strong>本地 Agent 工作台（行级 Diff 撤销、@文件、PDF/Office 原生解析、内置分屏浏览器）</strong></summary>
+<summary><strong>本地 Agent 工作台（无限单对话、行级 Diff 撤销、@文件、PDF/Office 解析与内置分屏浏览器）</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" alt="GogoStudio 本地 Agent 工作台" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png?v=0.8.0" alt="GogoStudio 本地 Agent 工作台" width="100%" />
 </picture>
 </details>
 
 <details>
-<summary><strong>16 款主流工具一键接入与无损回滚中心</strong></summary>
+<summary><strong>16 款主流工具一键接入、Claude Code gogo-baton 护盾与无损回滚中心</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 16 款工具一键接入" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png?v=0.8.0" alt="GogoStudio 16 款工具一键接入" width="100%" />
 </picture>
 </details>
 
@@ -77,19 +85,19 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 <summary><strong>概览看板（26 周贡献热力图、三色模型统计与调用明细）</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png" alt="GogoStudio 概览看板" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png?v=0.8.0" alt="GogoStudio 概览看板" width="100%" />
 </picture>
 </details>
 
 <details>
-<summary><strong>10+ 内置与自定义工作包（WorkPacks）</strong></summary>
+<summary><strong>16 个内置与自定义工作包（WorkPacks）</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png" alt="GogoStudio 工作包" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png?v=0.8.0" alt="GogoStudio 工作包" width="100%" />
 </picture>
 </details>
 
@@ -120,9 +128,9 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 
 ---
 
-## 下载安装（`v0.7` 底座 · 启动自动热更至最新 `v0.7.x`）
+## 下载安装（`v0.7` 底座 · 启动自动热更至最新 `v0.8.x`）
 
-本安装包为 `v0.7.0` 原生底座，内置 **Ed25519 数字签名增量热更新引擎**（约 700 KB 补丁，香港高速对象存储分发）——首次安装启动后几秒内即自动无感升级至最新 `v0.7.x` 补丁，日常小版本更新无需反复重新下载安装包。
+本安装包为 `v0.7.0` 原生底座，内置 **Ed25519 数字签名增量热更新引擎**（约 720 KB 补丁，香港高速对象存储分发），首次安装启动后几秒内即自动无感升级至最新 `v0.8.x` 补丁，日常小版本更新无需反复重新下载安装包。
 
 | 系统平台 | 安装包类型 | 高速直链下载 |
 | :--- | :--- | :--- |

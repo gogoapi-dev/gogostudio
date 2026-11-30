@@ -28,7 +28,15 @@
 
 ---
 
-https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
+<div align="center">
+  <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4" title="Watch the 55s GogoStudio v0.8.0 Flagship Tour (1080p with Narration)">
+    <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-poster.jpg" width="100%" alt="GogoStudio v0.8.0 55s Flagship Promo — Infinite Thread, 16 CLIs, 163MB Lightweight" />
+  </a>
+  <p>
+    ▶️ <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>Watch the 55s GogoStudio v0.8.0 Flagship Film (1080p HD · Audio)</strong></a> ·
+    <a href="https://gogoapi.dev/download"><strong>Inline Player &amp; Direct Download</strong></a>
+  </p>
+</div>
 
 ## Why GogoStudio?
 
@@ -54,42 +62,42 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 ## Screenshots
 
 <details open>
-<summary><strong>Local Agent Workbench (Diff Revert, @file, Native PDF/Office Parsing, Managed Browser & WorkPacks)</strong></summary>
+<summary><strong>Local Agent Workbench (Diff Revert, @file, Native PDF/Office Parsing, Managed Browser &amp; Infinite Thread)</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png" alt="GogoStudio Local Agent Workbench" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/agent-dark.png?v=0.8.0" alt="GogoStudio Local Agent Workbench" width="100%" />
 </picture>
 </details>
 
 <details>
-<summary><strong>16-Tool 1-Click Integrations & Lossless Rollback Center</strong></summary>
+<summary><strong>16-Tool 1-Click Integrations, Claude Code gogo-baton Hooks &amp; Lossless Rollback</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png" alt="GogoStudio 16-Tool 1-Click Integrations" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/integrations-dark.png?v=0.8.0" alt="GogoStudio 16-Tool 1-Click Integrations" width="100%" />
 </picture>
 </details>
 
 <details>
-<summary><strong>Overview Dashboard (26-Week Heatmap, Stacked Model Breakdown & Usage Logs)</strong></summary>
+<summary><strong>Overview Dashboard (26-Week Heatmap, Stacked Model Breakdown &amp; Usage Logs)</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png" alt="GogoStudio Overview Dashboard" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/overview-dark.png?v=0.8.0" alt="GogoStudio Overview Dashboard" width="100%" />
 </picture>
 </details>
 
 <details>
-<summary><strong>10+ Built-in WorkPacks & Custom Role Templates</strong></summary>
+<summary><strong>16 Built-in WorkPacks &amp; Custom Role Templates</strong></summary>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-light.png" />
-  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png" alt="GogoStudio WorkPacks" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png?v=0.8.0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-light.png?v=0.8.0" />
+  <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/packs-dark.png?v=0.8.0" alt="GogoStudio WorkPacks" width="100%" />
 </picture>
 </details>
 
@@ -120,9 +128,9 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 
 ---
 
-## Download & Install (`v0.7` Base · Auto Hot-Updates to Latest `v0.7.x`)
+## Download & Install (`v0.7` Base · Auto Hot-Updates to Latest `v0.8.x`)
 
-Install the `v0.7.0` base binary once — on first launch GogoStudio automatically verifies and applies the latest **Ed25519-signed** `v0.7.x` delta hot-update patch (~700 KB) in seconds, with no reinstall needed.
+Install the `v0.7.0` base binary once — on first launch GogoStudio automatically verifies and applies the latest **Ed25519-signed** `v0.8.x` delta hot-update patch (~720 KB) in seconds, with no reinstall needed.
 
 | Platform | Package | Direct Download |
 | :--- | :--- | :--- |
