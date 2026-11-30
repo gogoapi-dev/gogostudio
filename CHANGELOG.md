@@ -2,6 +2,20 @@
 
 All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.7.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~700 KB) on top of the `v0.7.0` base binary.
 
+## v0.8.0 (Milestone Hot Update) — 2026-11-30
+**Infinite Thread & Invisible Epoch Relay (Native `gogo-baton@0.1.0` Engine) + 1-Click Claude Code Hooks**
+- **Infinite Thread · Dual-Track Decoupling**: Natively integrates our MIT open-source [`gogo-baton@0.1.0`](https://github.com/gogoapi-dev/gogo-baton) (`gogo-baton/core`) engine (`+27.7 KB` net in `main.cjs`, 0 external runtime dependencies). Decouples the continuous UI thread (`uiMessages`) from the LLM context frame (`epochContext`) so you never have to open a new chat or type `/clear`.
+- **3 Hidden Prompt-Cache Killers Fixed**: Switched system prompt timestamp from per-second to `YYYY-MM-DD` (strict byte-immutable prefix within each epoch), removed old `.slice(-24)` prefix-breaking truncation, and added Anthropic `cache_control: { type: "ephemeral" }` breakpoints (with automatic BYOK 400 fallback).
+- **Write-Time SpillStore + Silent Dual-Trigger Relay**: Oversized tool outputs (`>4 KB` or `>120 lines`) spill to `~/.gogo-baton/` at write time (leaving head 30 + tail 30 + path without mutating warm prefixes). Silently compiles a 5-section local checkpoint and starts a fresh epoch only on ① cold-cache return (`TTL expired` & `>80K`) or ② context sweet-spot (`≥160K`) — enforcing `tool_use/tool_result` pairing and wholesale `thinking` strip across epochs across Anthropic, OpenAI Chat, and OpenAI Responses protocols.
+- **Zero-Bloat UI & Claude Code Hooks**: Zero popups or noisy gauges — renders only a whisper-quiet clickable divider when an invisible relay occurs (`已无感接力上下文 · 省 XX% Token`). The **1-Click Sync → Claude Code** card now includes an optional checkbox to install/uninstall `gogo-baton` Hooks (preserving existing `statusLine` via `--chain`).
+
+## v0.7.8 – v0.7.14 (Hot Updates) — 2026-11-29 – 2026-11-30
+**Workbench Polish, In-Pane Browser Preview & Zero-Cost Tab Suggestions**
+- **3-Step Onboarding & BYOK Hardening (`v0.7.8`)**: Dual-protocol BYOK support, 3-step first-run onboarding, zero-telemetry UA + local Key accounting, anti-blank tab switching, and automatic model list refresh.
+- **Model Picker & Responsive Split-Pane (`v0.7.9 – v0.7.10`)**: Unified model capability badges with web, fixed Gemini mini classification, and resolved narrow split-pane composer clipping.
+- **Focused 720px Reader & Tab Ghost Suggestions (`v0.7.11 – v0.7.12`)**: Narrowed workbench stream to a calm 720px reading column and added zero-cost local Tab ghost reply suggestions (strictly filtered to skip small talk).
+- **Quiet Breathing Indicator & In-Pane `file://` Preview (`v0.7.13 – v0.7.14`)**: Simplified active-work animation to a subtle breathing dot, routed HTML/web previews through the built-in managed browser, and fixed `file://` preview & trace collapse ergonomics.
+
 ## v0.7.7 (Hot Update) — 2026-11-29
 **Real-Time Voice Dictation, Full-Height Browser Split & Warm Charcoal Workbench**
 - **Real-Time Continuous Voice Dictation**: Dual-engine STT (`SenseVoiceSmall` primary + `Groq Whisper` automatic failover, ~220 ms latency) with VAD auto-segmentation, live typing as you speak, terracotta mic stop control, and silence energy gating to filter background noise.

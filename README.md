@@ -11,7 +11,8 @@
   <strong>English</strong> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://gogoapi.dev/download">Official Download</a> ·
-  <a href="https://gogoapi.dev/docs">Docs</a>
+  <a href="https://gogoapi.dev/docs">Docs</a> ·
+  <a href="https://github.com/gogoapi-dev/gogo-baton">gogo-baton (MIT)</a>
 </p>
 
 <p>
@@ -46,6 +47,7 @@ If you use multiple AI coding tools — **Claude Code, Codex, OpenCode, Cline, Q
 4. **Layered Multi-Model Agent, Live Voice & Full-Height Browser Split (`@file` · Skills · BG Tasks)** — Mount any folder for line-level red/green Diff editing with persistent revert, dictate prompts hands-free via **real-time dual-engine voice STT** (`~220 ms`, VAD auto-segmentation), route **Research Subagents** to fast/cheap models (e.g., DeepSeek/GLM), auto-delegate screenshots to a cached **Vision Helper** for text-only main models, bind a client-side **pre-TTFT Fallback** (zero local proxy port), load **3-tier isolated Skills**, parse **PDF / Word / Excel / PPT**, and inspect live pages in an **edge-to-edge split-pane browser with automatic CDP dark-mode sync**.
 5. **Zero Silent Telemetry & Live Outbound Audit Log** — Zero background heartbeats or anonymous device tracking. Inspect the last 50 outbound requests (origin, path, status, latency — keys/queries strictly stripped) live in memory inside Settings, alongside **Workspace Trust Guard** (red-flagging `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD`), **Ed25519-signed** hot updates, **OS Keychain / DPAPI** (`0600`), idle WebView memory reclamation (`~163 MB` idle), and DNS-resolved **SSRF** protection.
 6. **Local 26-Week Heatmap & Token/TPS Thermal Receipt** — Even in Guest/BYOK mode, get split per-model token breakdown (`input / cache read / output`, subagent & vision accounted separately), 26-week activity grid, and 1-click **2x Retina Token & TPS Thermal Receipt** PNG export (`tok/s`, `TTFT`, cache hit rate).
+7. **Infinite Thread & Invisible Epoch Relay (`v0.8.0`, Powered by Open-Source [`gogo-baton`](https://github.com/gogoapi-dev/gogo-baton))** — Never open a new chat or type `/clear` again: decouples the continuous UI thread from the LLM context frame, spills oversized tool outputs (`>4 KB`) at write time without mutating warm Prompt Cache prefixes, silently hands off a fresh epoch on cold-cache return (`>80K`) or `160K` sweet-spot with zero popups, and optionally installs `gogo-baton` Hooks right from the 1-click Claude Code sync card.
 
 ---
 

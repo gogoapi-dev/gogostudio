@@ -11,7 +11,8 @@
   <a href="./README.md">English</a> ·
   <strong>简体中文</strong> ·
   <a href="https://gogoapi.dev/download">官网下载</a> ·
-  <a href="https://gogoapi.dev/docs">使用文档</a>
+  <a href="https://gogoapi.dev/docs">使用文档</a> ·
+  <a href="https://github.com/gogoapi-dev/gogo-baton">gogo-baton 开源内核</a>
 </p>
 
 <p>
@@ -46,6 +47,7 @@ https://github.com/user-attachments/assets/49893e12-61de-4f0a-9b13-b79aa6a7cf61
 4. **分层多模型 Agent、实时语音听写 & 通顶分屏浏览器（`@文件` · Skills · 后台任务）**：挂载目录即可行级 Diff 改代码并撤销；支持 **双活实时语音听写**（`~220ms` 延迟、停顿自动分句上屏）、将 **研究子代理** 独立路由给 DeepSeek/GLM 等便宜快模型、为纯文本主模型自动委派并缓存 **视觉辅助看图**、在客户端调用层绑定 **首字输出前自动主备 Fallback**（绝不开本地反代端口）与模型别名；内置三层隔离 Skills、后台任务管理、PDF/Office 原生解析与**通顶贴边内置分屏浏览器（支持 Electron CDP 网页暗黑模式自动适配）**。
 5. **零静默遥测 + 本地外发请求透明日志**：默认彻底移除后台心跳与匿名设备追踪，设置页内置**纯内存 50 条外发请求透明日志**（自动剥离 Key/Query，随时抓包核验）；配合 **项目级信任守卫**（对 `NODE_OPTIONS`/`DYLD_*`/`LD_PRELOAD` 标红告警）、**Ed25519 数字签名**热更新、**Keychain / DPAPI** 系统加密（`0600`）、闲置 WebView 进程释放（空载约 `163 MB`）与逐跳 DNS **SSRF 防护**。
 6. **本机 26 周热力图 & Token/TPS 热敏小票**：免登录纯 BYOK 同样提供完整本地统计（主模型 / 子代理 / 视觉调用独立分账），并支持一键生成 **2x 高清锯齿热敏实测小票 PNG**（印出实测 `tok/s`、首字延迟 `TTFT` 与缓存命中率）。
+7. **无限单对话 · 隐形换棒（`v0.8.0`，原生内置开源内核 [`gogo-baton`](https://github.com/gogoapi-dev/gogo-baton)）**：彻底告别聊长了被迫新建窗口或敲 `/clear`——底层将 UI 连续消息流与发给大模型的上下文帧解耦，超长工具日志在写入时自动落盘截断、热缓存期绝不改旧前缀；仅在缓存过期回来（`>80K`）或达到 `160K` 甜点线时后台静默切新 Epoch（0 弹窗，前台仅留一条极淡可展开灰线），并支持在「一键接入 → Claude Code」卡片里顺手勾选安装 `gogo-baton` Hooks。
 
 ---
 
