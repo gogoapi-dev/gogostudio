@@ -28,13 +28,13 @@
 
 ---
 
+https://github.com/user-attachments/assets/6284df72-184e-41c9-9a18-25305ebe54d8
+
 <div align="center">
-  <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4" title="观看 55 秒 GogoStudio v0.8.0 旗舰有声宣传片">
-    <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-poster.jpg" width="100%" alt="GogoStudio v0.8.0 55 秒有声旗舰宣传片 — 无限单对话 / 16 款 CLI / 163MB 轻量" />
-  </a>
   <p>
-    ▶️ <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>点击播放 55 秒 GogoStudio v0.8.0 旗舰宣传片（1080p 有声解说）</strong></a> ·
-    <a href="https://gogoapi.dev/download"><strong>官网内嵌播放与高速直链下载</strong></a>
+    ▶️ <strong>55 秒 GogoStudio 旗舰宣传片（1080p 有声解说，支持页内直接播放）</strong> ·
+    <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>国内高速镜像</strong></a> ·
+    <a href="https://gogoapi.dev/download"><strong>官网高速直链下载</strong></a>
   </p>
 </div>
 

@@ -28,13 +28,13 @@
 
 ---
 
+https://github.com/user-attachments/assets/6284df72-184e-41c9-9a18-25305ebe54d8
+
 <div align="center">
-  <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4" title="Watch the 55s GogoStudio v0.8.0 Flagship Tour (1080p with Narration)">
-    <img src="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-poster.jpg" width="100%" alt="GogoStudio v0.8.0 55s Flagship Promo — Infinite Thread, 16 CLIs, 163MB Lightweight" />
-  </a>
   <p>
-    ▶️ <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>Watch the 55s GogoStudio v0.8.0 Flagship Film (1080p HD · Audio)</strong></a> ·
-    <a href="https://gogoapi.dev/download"><strong>Inline Player &amp; Direct Download</strong></a>
+    ▶️ <strong>55s GogoStudio Flagship Tour (1080p · Audio)</strong> ·
+    <a href="https://gogoapi-media-1319841569.cos.ap-hongkong.myqcloud.com/static/studio/gogostudio-v0.8.0-flagship-promo.mp4"><strong>High-Bitrate Mirror</strong></a> ·
+    <a href="https://gogoapi.dev/download"><strong>Direct Download</strong></a>
   </p>
 </div>
 
