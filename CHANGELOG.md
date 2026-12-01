@@ -1,6 +1,14 @@
 # Changelog
 
-All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.8.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~750 KB) on top of the `v0.7.0` base binary.
+All notable milestone releases and delta hot-updates of **GogoStudio** are documented here. Minor `v0.8.x` updates ship automatically via the Ed25519-signed in-app delta hot-update engine (~755 KB) on top of the `v0.7.0` base binary.
+
+## v0.8.2 (Hot Update) — 2026-12-01
+**Docked Live Task Progress Bar, 90s Subagent Timeout & Live Progress, Explicit Abort Resume & Cleaner Deliverable Grouping**
+- **Docked Single-Truth Progress Bar (`DockedPlanBar`)**: Replaced scattered historical per-message plan cards with a single-line docked progress bar directly above the composer (click to expand with bounded scroll, scoped strictly to the latest turn, transitions cleanly to a static paused state when interrupted, dismissible when done or paused, and auto-resets on session switch).
+- **Subagent 90s Independent Timeout & Step-by-Step Progress**: Isolated research subagents with an independent `AbortController` and 90s timeout (timer pauses while awaiting user approval, fallback to the main model shares the same deadline, and parallel subagents use reference counting for live status cleanup). Streams live step progress into the status bar instead of waiting silently.
+- **Explicit Abort State & Safe Resume**: Persists token usage and abort reason across both in-loop and stream-level cancellations with clean `tool_use/tool_result` recovery (no orphan 400s on next turn), showing a subtle abort bar with a 1-click **Continue** action scoped strictly to the latest message.
+- **Deliverable Card Cleanup & Primary/Secondary Grouping**: Immediately removes deleted temporary files from the deliverable strip, preserves total line counts when a file is written and then edited in the same turn, highlights previewable HTML/SVG entry files above a collapsible supporting CSS/JS row, and suppresses false build/typecheck Tab suggestions on pure static HTML projects while retaining detection for npm/Vite/TS/SCSS repos.
+- **Cache-Safe Runtime Nudges**: Guides text-only models (without a vision helper) to prefer `browser_snapshot`/`browser_eval` over redundant screenshots and adds a subtle 6-step plan reminder inside the current tool batch without mutating the Prompt Cache prefix.
 
 ## v0.8.1 (Hot Update) — 2026-12-01
 **6 Flagship Executable WorkPacks, Pre-flight Tool Probe Sheet, Built-in Local Python Helpers & Verified Turn Receipts**
